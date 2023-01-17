@@ -65,8 +65,8 @@ AD-asennus luo myös DNS-Palvelimen, siihen lisätään **forvarder**-asetukset 
 UseRootHint        | True
 Timeout(s)         | 3
 EnableReordering   | True
-IPAddress          | {10.66.0.2, 10.66.0.3}
-ReorderedIPAddress | {10.66.0.2, 10.66.0.3}
+IPAddress          | `10.66.0.2`, `10.66.0.3`
+ReorderedIPAddress | `10.66.0.2`, `10.66.0.3`
 
 ***
 
