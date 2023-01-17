@@ -56,8 +56,6 @@ Install-ADDSForest `
 -NoRebootOnCompletion:$false `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
-
-
 ```
 
 AD-asennus luo myös DNS-Palvelimen, siihen lisätään **forvarder**-asetukset luokan DNS-Palvelimiin
