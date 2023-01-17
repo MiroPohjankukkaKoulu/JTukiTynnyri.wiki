@@ -61,7 +61,7 @@ Install-ADDSForest `
 AD-asennus luo myös DNS-Palvelimen, siihen lisätään **forvarder**-asetukset luokan DNS-Palvelimiin
 
 |Asetus|Arvo|
-|***|***|
+|---|---|
 UseRootHint        | True
 Timeout(s)         | 3
 EnableReordering   | True
