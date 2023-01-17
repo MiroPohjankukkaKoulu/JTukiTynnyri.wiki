@@ -60,6 +60,8 @@ Install-ADDSForest `
 
 ```
 
+AD-asennus luo myös DNS-Palvelimen, siihen lisätään **forvarder**-asetukset luokan DNS-Palvelimiin
+
 ***
 
 ## JTAD2
