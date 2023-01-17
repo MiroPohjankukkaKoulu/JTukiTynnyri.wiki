@@ -20,6 +20,8 @@ Verkkokortti | VMNet 2 (Host only)
 
 Käyttöjärjestelmänä on Windows Server 2022 Stantard
 
+***
+
 ## JTAD2
 
 Järjestelmän toinen hakemistopalvelin on nimeltään _JTAD2.sysmaintenance.intra_ ja sillä on kiinteä ip-osoite: `192.168.192.11`
