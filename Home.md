@@ -21,3 +21,10 @@ Verkkokortti | VMNet 2 (Host only)
 ## JTAD2
 
 Järjestelmän toinen hakemistopalvelin on nimeltään _JTAD2.sysmaintenance.intra_ ja sillä on kiinteä ip-osoite: `192.168.192.11`
+
+|Asetus|Arvo|
+|---|---|
+Keskusmuisti |4 GB
+Ytimet | 4
+Levytila | 60
+Verkkokortti | VMNet 2 (Host only)
