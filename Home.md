@@ -58,7 +58,11 @@ Install-ADDSForest `
 -Force:$true
 ```
 
-AD-asennus luo myös DNS-Palvelimen, siihen lisätään **forvarder**-asetukset luokan DNS-Palvelimiin
+AD palautus salasana: Q2werty
+
+AD-asennus luo myös DNS-Palvelimen, siihen lisätään **forvarder**-asetukset luokan DNS-Palvelimiin.
+
+Forwarder-palvelimina toimivat Rasekon sisäiset DNS-Palvelimet:
 
 |Asetus|Arvo|
 |---|---|
