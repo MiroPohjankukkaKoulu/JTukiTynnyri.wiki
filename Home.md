@@ -62,7 +62,7 @@ AD palautus salasana: Q2werty
 
 AD-asennus luo myös DNS-Palvelimen, siihen lisätään **forvarder**-asetukset luokan DNS-Palvelimiin.
 
-Forwarder-palvelimina toimivat Rasekon sisäiset DNS-Palvelimet:
+Forwarder-palvelimina toimivat Rasekon sisäiset DNS-Palvelimet: `10.66.0.2` ja `10.66.0.3`
 
 |Asetus|Arvo|
 |---|---|
