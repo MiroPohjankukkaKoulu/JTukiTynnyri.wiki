@@ -64,6 +64,9 @@ AD-asennus luo myös DNS-Palvelimen, siihen lisätään **forvarder**-asetukset 
 
 Forwarder-palvelimina toimivat Rasekon sisäiset DNS-Palvelimet: `10.66.0.2` ja `10.66.0.3`
 
+DNS-vyöhykkeet ovat seuraavat:
+
+
 |Asetus|Arvo|
 |---|---|
 UseRootHint        | True
