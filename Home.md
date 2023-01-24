@@ -79,8 +79,8 @@ Manuaalisesti rekisteröidyt ip:t :
 
 |HostName|RecordData|
 |---|---|
-jtad1|192.168.192.10
-jtad2|192.168.192.11
+JTAD1|192.168.192.10
+JTAD2|192.168.192.11
 LinuxTesti|192.168.192.60
 postgresql|192.168.192.50
 
