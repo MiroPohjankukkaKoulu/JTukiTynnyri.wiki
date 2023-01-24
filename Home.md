@@ -75,9 +75,9 @@ EnableReordering   | True
 IPAddress          | `10.66.0.2`, `10.66.0.3`
 ReorderedIPAddress | `10.66.0.2`, `10.66.0.3`
 
-Manuaalisesti rekisteröidyt ip:t :
+Manuaalisesti rekisteröidyt osoitteet :
 
-|HostName|RecordData|
+|DNS-Nimi|IP Osoite|
 |---|---|
 JTAD1|192.168.192.10
 JTAD2|192.168.192.11
