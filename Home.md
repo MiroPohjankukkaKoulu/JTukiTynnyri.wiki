@@ -78,6 +78,7 @@ ReorderedIPAddress | `10.66.0.2`, `10.66.0.3`
 Manuaalisesti rekisteröidyt ip:t :
 
 |HostName|RecordData|
+|---|---|
 jtad1|192.168.192.10
 jtad2|192.168.192.11
 LinuxTesti|192.168.192.60
