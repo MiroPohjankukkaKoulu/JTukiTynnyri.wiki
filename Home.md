@@ -84,6 +84,18 @@ JTAD2|`192.168.192.11`
 LinuxTesti|`192.168.192.60`
 postgresql|`192.168.192.50`
 
+# PostgreSQL-tietokantapalvelin
+**ADMINWS**-koneeseen on asennetu PostSQL 15 **EDB**-jakeluna. Palvelimeen tehtiin seuraavat asetukset:
+
+*Datahakemisto C:\Program Files\PostgreSQL\15\data
+*Windows-palvelutunnus postgres
+*Pääkäyttäjä postgres
+*Salasana Q2werty
+*TCP-portti 5432
+*PGBouncer-portti 6432
+*PGagentti 
+*PostGIS-laajennus
+
 ***
 
 ## JTAD2
