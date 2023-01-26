@@ -95,6 +95,9 @@ postgresql|`192.168.192.50`
 * PGBouncer-portti 6432
 * PGagentti 
 * PostGIS-laajennus
+* Ajurit: JDBC, ODBC 64 b sekä .net
+
+Palvelua varten DNS-palvelimelle luotiin aliastietue postgreSQL.sysmaintenance.intra
 
 ***
 
