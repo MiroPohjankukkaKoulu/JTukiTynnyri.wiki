@@ -45,11 +45,11 @@ sitten lisää tietokoneesi salasana, jonka jälkeen tee:
 
 `psql`
 
-`CREATE ROLE käyttäjänimi PASSWORD salasana SUPERUSER INHERIT LOGIN` =========== (Salasana = Q2werty ||| Käyttäjä postgres
+`CREATE ROLE käyttäjänimi PASSWORD salasana SUPERUSER INHERIT LOGIN` ======= (Salasana = Q2werty ||| Käyttäjä postgres)
 
-5. Sitten yhdistetään toiseen koneeseen.
+**5. Sitten yhdistetään toiseen koneeseen.**
 
- Mene workstationiin missä on postgresql (ei tämä ubuntu).
+Mene workstationiin missä on postgresql (ei tämä ubuntu).
 
 Avaa PGadmin 4, Paina servers päällä mouse2 ---> Register ---> Server
 
