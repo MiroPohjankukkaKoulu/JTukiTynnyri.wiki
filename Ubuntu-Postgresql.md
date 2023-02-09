@@ -4,8 +4,8 @@
 Sitten piti configuroida muutama asetus eri tavalla paikoista: `/etc/postgresql/14/main/postgresql.conf`  sekä  `/etc/postgresql/14/main/pg_hba.conf`
 ```
 ** # 1. Ensin mennään cd komennolla oikeaan paikkaan. esim: **
-`cd /etc`
-`cd postgresql`
+'cd /etc'
+'cd postgresql'
 `cd 14`
 `cd main`
 `sudo nano postgresql.conf`
