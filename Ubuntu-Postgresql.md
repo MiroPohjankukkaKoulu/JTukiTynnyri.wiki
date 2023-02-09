@@ -45,7 +45,7 @@ sitten lisää tietokoneesi salasana, jonka jälkeen tee:
 
 `psql`
 
-`CREATE ROLE käyttäjänimi PASSWORD salasana SUPERUSER INHERIT LOGIN`
+`CREATE ROLE käyttäjänimi PASSWORD salasana SUPERUSER INHERIT LOGIN` =========== (Salasana = Q2werty ||| Käyttäjä postgres
 
 5. Sitten yhdistetään toiseen koneeseen.
 
