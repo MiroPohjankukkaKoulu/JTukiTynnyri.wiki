@@ -47,7 +47,9 @@ sitten lisää tietokoneesi salasana, jonka jälkeen tee:
 
 `psql`
 
-`CREATE ROLE käyttäjänimi PASSWORD salasana SUPERUSER INHERIT LOGIN` ======= (Salasana = Q2werty ||| Käyttäjä postgres)
+`CREATE ROLE käyttäjänimi PASSWORD salasana SUPERUSER INHERIT LOGIN` ======= (Salasana = Q2werty ||| Käyttäjä postgres) 
+
+`/du` komennolla näet käyttäjän nimen kun olet psql paikassa.
 
 ### **5. Sitten yhdistetään toiseen koneeseen.**
 
@@ -70,3 +72,10 @@ General kohdassa kirjoita vain yhteyden nimi.
 ### **6. Webmin hallinta**
 
 Ensin latasimme webminin-hallintasovelluksen ubuntuun käyttäjien ja palveluiden hallintaan, tältä sivulta ohjeet: **https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-ubuntu-20-04** Sovellus kuuntelee TCP porttia `10000`
+
+### **7. paikkatietolaajennuksen postgis aasennus**
+
+Tee `apt-update`, sitten:
+`sudo apt install postgis`
+
+Nyt se on asennettu
