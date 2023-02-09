@@ -33,7 +33,7 @@ host     all             all             192.168.192.0/24        scram-sha-256
  lataa app storesta "firewall configuration", kun olet ladannut sen, avaa sovellus.
  Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE"
  Siellä menemme simple lehdelle jossa määritämme nimeksi nimen jonka haluamme, protocol kohtaan "TCP" ja porttiin portti joka luki postgresql nanossa ensimmäisessä vaiheessaa. (vakio 5432)
-sitten paina portin perässä olevaa nuolta, se siirtää sinut advanced puolelle jossa painat vin kerran **add** nappia
+sitten paina portin perässä olevaa nuolta, se siirtää sinut advanced puolelle jossa painat vain kerran **add** nappia
 
 
 
