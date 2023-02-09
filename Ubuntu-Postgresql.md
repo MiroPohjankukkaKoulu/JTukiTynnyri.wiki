@@ -20,7 +20,7 @@ Sitten piti configuroida muutama asetus eri tavalla paikoista: `/etc/postgresql/
  
 sekä connection settings kohta "#superuser_reserved_connections = 3" muutetaan: superuser_reserved_connections = 3 (risuaita pois)
 
-### **2. jos olet viellä main hakemiston alla, tee seuraava:**
+### **2. Jos olet viellä main hakemiston alla, tee seuraava:**
 
 `sudo nano pg_hba_conf`
 
@@ -30,7 +30,7 @@ Allow connections from local network
 
 host     all             all             192.168.192.0/24        scram-sha-256
 
-### **3. sitten palomuurin kimppuun**
+### **3. Sitten palomuurin kimppuun**
 
  lataa app storesta "firewall configuration", kun olet ladannut sen, avaa sovellus.
  Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE"
