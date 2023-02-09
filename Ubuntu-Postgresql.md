@@ -29,6 +29,7 @@ Allow connections from local network
 host     all             all             192.168.192.0/24        scram-sha-256
 
  **3. sitten palomuurin kimppuun**
+
  lataa app storesta "firewall configuration", kun olet ladannut sen, avaa sovellus.
  Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE"
  Siellä menemme simple lehdelle jossa määritämme nimeksi nimen jonka haluamme, protocol kohtaan "TCP" ja porttiin portti joka luki postgresql nanossa ensimmäisessä vaiheessaa. (vakio 5432) [minulla on 5434]
