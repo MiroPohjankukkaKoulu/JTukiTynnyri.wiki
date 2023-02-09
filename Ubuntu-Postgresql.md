@@ -3,7 +3,7 @@
 
 Sitten piti configuroida muutama asetus eri tavalla paikoista: `/etc/postgresql/14/main/postgresql.conf`  sekä  `/etc/postgresql/14/main/pg_hba.conf`
 
-**  1. Ensin mennään cd komennolla oikeaan paikkaan. esim: **
+**1. Ensin mennään cd komennolla oikeaan paikkaan. esim:**
 
 `cd /etc`
 
@@ -19,7 +19,7 @@ Sitten piti configuroida muutama asetus eri tavalla paikoista: `/etc/postgresql/
  
 sekä connection settings kohta "#superuser_reserved_connections = 3" muutetaan: superuser_reserved_connections = 3 (risuaita pois)
 
-**  2. jos olet viellä main hakemiston alla, tee seuraava: **
+**2. jos olet viellä main hakemiston alla, tee seuraava:**
 
 `sudo nano pg_hba_conf`
 
