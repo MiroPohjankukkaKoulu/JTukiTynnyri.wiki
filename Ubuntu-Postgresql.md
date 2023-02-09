@@ -1,14 +1,11 @@
-Latasin repositoryn ja ubuntun, tee se näin:
+***
 
-`sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list`
+### Latasin repositoryn ja ubuntun, tee se näin:
+
+`sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" > /etc/apt/sources.list.d/pgdg.list'`
 `wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -`
 `sudo apt-get update`
 `sudo apt-get -y install postgresql-15`
-
-***
-Latasin postgresql oletus asetuksilla ubuntu repositorystä, apt-get komennolla.
-
-Sitten piti configuroida muutama asetus eri tavalla paikoista: `/etc/postgresql/14/main/postgresql.conf`  sekä  `/etc/postgresql/14/main/pg_hba.conf`
 
 ### **1. Ensin mennään cd komennolla oikeaan paikkaan. esim:**
 
@@ -16,7 +13,7 @@ Sitten piti configuroida muutama asetus eri tavalla paikoista: `/etc/postgresql/
 
 `cd postgresql`
 
-`cd 14`
+`cd 15`
 
 `cd main`
 
