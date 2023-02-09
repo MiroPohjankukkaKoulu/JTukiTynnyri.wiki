@@ -1,14 +1,8 @@
-# moi
-
-## moi
-
-### moi
-
 Latasin postgresql oletus asetuksilla ubuntu repositorystä, apt-get komennolla.
 
 Sitten piti configuroida muutama asetus eri tavalla paikoista: `/etc/postgresql/14/main/postgresql.conf`  sekä  `/etc/postgresql/14/main/pg_hba.conf`
 
-**1. Ensin mennään cd komennolla oikeaan paikkaan. esim:**
+### **1. Ensin mennään cd komennolla oikeaan paikkaan. esim:**
 
 `cd /etc`
 
@@ -24,7 +18,7 @@ Sitten piti configuroida muutama asetus eri tavalla paikoista: `/etc/postgresql/
  
 sekä connection settings kohta "#superuser_reserved_connections = 3" muutetaan: superuser_reserved_connections = 3 (risuaita pois)
 
-**2. jos olet viellä main hakemiston alla, tee seuraava:**
+### **2. jos olet viellä main hakemiston alla, tee seuraava:**
 
 `sudo nano pg_hba_conf`
 
@@ -33,14 +27,14 @@ sekä connection settings kohta "#superuser_reserved_connections = 3" muutetaan:
 Allow connections from local network
 host     all             all             192.168.192.0/24        scram-sha-256
 
- **3. sitten palomuurin kimppuun**
+### **3. sitten palomuurin kimppuun**
 
  lataa app storesta "firewall configuration", kun olet ladannut sen, avaa sovellus.
  Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE"
  Siellä menemme simple lehdelle jossa määritämme nimeksi nimen jonka haluamme, protocol kohtaan "TCP" ja porttiin portti joka luki postgresql nanossa ensimmäisessä vaiheessaa. (vakio 5432)
 sitten paina portin perässä olevaa nuolta, se siirtää sinut advanced puolelle jossa painat vain kerran **add** nappia
 
-**4. Postgres käyttäjän luonti.**
+### **4. Postgres käyttäjän luonti.**
 
 Postgressiin pitää tehdä pää käyttäjä, teemme sen näin:
 
@@ -52,7 +46,7 @@ sitten lisää tietokoneesi salasana, jonka jälkeen tee:
 
 `CREATE ROLE käyttäjänimi PASSWORD salasana SUPERUSER INHERIT LOGIN` ======= (Salasana = Q2werty ||| Käyttäjä postgres)
 
-**5. Sitten yhdistetään toiseen koneeseen.**
+### **5. Sitten yhdistetään toiseen koneeseen.**
 
 Mene workstationiin missä on postgresql (ei tämä ubuntu).
 
