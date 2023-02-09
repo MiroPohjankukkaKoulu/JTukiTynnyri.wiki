@@ -15,7 +15,7 @@ Sitten piti configuroida muutama asetus eri tavalla paikoista: `/etc/postgresql/
 
 `sudo nano postgresql.conf`
 
- siellä connection settings kohta "#listen_addresses = "local host"" muutetaan: listen_addresses = "*" (risuaita alusta pois sekä viimeneinen osa muutetaan tähteen.)
+ siellä connection settings kohta "#listen_addresses = "local host"" muutetaan: listen_addresses = '*' (risuaita alusta pois sekä viimeneinen osa muutetaan tähteen.)
  
 sekä connection settings kohta "#superuser_reserved_connections = 3" muutetaan: superuser_reserved_connections = 3 (risuaita pois)
 
@@ -34,6 +34,36 @@ host     all             all             192.168.192.0/24        scram-sha-256
  Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE"
  Siellä menemme simple lehdelle jossa määritämme nimeksi nimen jonka haluamme, protocol kohtaan "TCP" ja porttiin portti joka luki postgresql nanossa ensimmäisessä vaiheessaa. (vakio 5432)
 sitten paina portin perässä olevaa nuolta, se siirtää sinut advanced puolelle jossa painat vain kerran **add** nappia
+
+**4. Postgres käyttäjän luonti.**
+
+Postgressiin pitää tehdä pää käyttäjä, teemme sen näin:
+
+`sudo -i -u postgresql`
+
+sitten lisää tietokoneesi salasana, jonka jälkeen tee:
+
+`psql`
+
+`CREATE ROLE käyttäjänimi PASSWORD salasana SUPERUSER INHERIT LOGIN`
+
+5. Sitten yhdistetään toiseen koneeseen.
+
+ Mene workstationiin missä on postgresql (ei tämä ubuntu).
+
+Avaa PGadmin 4, Paina servers päällä mouse2 ---> Register ---> Server
+
+General kohdassa kirjoita vain yhteyden nimi. 
+
+Connection kohtaan:
+
+**Hostname/address**, ubuntun ip osoite. (jos ei toimi määritä ubuntussa kiinteä ip, ei dhcp)
+
+**Port**, portti joka on määritelty postgresql.conf tiedostossa sekä palomuurissa.
+
+**Username**, käyttäjänimi minkä teit aikasemmin ubuntussa
+
+**Password**, Salasana jonka teit aikasemmin ubuntussa
 
 
 
