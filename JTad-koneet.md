@@ -5,7 +5,7 @@
 Palvelimet on toteutettu virtualisoituna **VMWare**-alustalla.
 Sen rakenne on seuraava:
 
-![JTVerkko_koko_A4 drawio](https://user-images.githubusercontent.com/122879700/212892664-d72f43a3-70dc-49e3-8960-733b89d600b6.png)
+https://github.com/MiroPohjankukkaKoulu/JTukiTynnyri/blob/main/docs/pictures/JTVerkko_koko_A4.drawio.png
 
 ## JTAD1
 
