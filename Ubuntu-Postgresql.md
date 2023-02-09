@@ -67,6 +67,6 @@ General kohdassa kirjoita vain yhteyden nimi.
 
 **Password**, Salasana jonka teit aikasemmin ubuntussa
 
+# **6. Webmin hallinta**
 
-
-```
+Ensin latasimme webminin-hallintasovelluksen ubuntuun käyttäjien ja palveluiden hallintaan, tältä sivulta ohjeet: **https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-ubuntu-20-04**
