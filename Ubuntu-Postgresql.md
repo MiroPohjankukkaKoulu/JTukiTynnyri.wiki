@@ -69,4 +69,4 @@ General kohdassa kirjoita vain yhteyden nimi.
 
 ### **6. Webmin hallinta**
 
-Ensin latasimme webminin-hallintasovelluksen ubuntuun käyttäjien ja palveluiden hallintaan, tältä sivulta ohjeet: **https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-ubuntu-20-04**
+Ensin latasimme webminin-hallintasovelluksen ubuntuun käyttäjien ja palveluiden hallintaan, tältä sivulta ohjeet: **https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-ubuntu-20-04** Sovellus kuuntelee TCP porttia `10000`
