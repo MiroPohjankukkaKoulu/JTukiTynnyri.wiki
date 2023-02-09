@@ -57,7 +57,7 @@ Avaa PGadmin 4, Paina servers päällä mouse2 ---> Register ---> Server
 
 General kohdassa kirjoita vain yhteyden nimi. 
 
-Connection kohtaan:
+**Connection** välilehteen:
 
 **Hostname/address**, ubuntun ip osoite. (jos ei toimi määritä ubuntussa kiinteä ip, ei dhcp)
 
