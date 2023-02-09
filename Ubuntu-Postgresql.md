@@ -23,10 +23,11 @@ sekä connection settings kohta "#superuser_reserved_connections = 3" muutetaan:
 
 `sudo nano pg_hba_conf`
 
- kun liikut näkymää vähän alaspäin vastaan tulee sinisen tekstin jälkeen pätkiä valkoista tekstiä. Sienne lisää Ipv6 tekstirivien alapuolelle alla oleva tekstin pätkä.
+ kun liikut näkymää vähän alaspäin vastaan tulee sinisen tekstin jälkeen pätkiä valkoista tekstiä. Sinne lisää Ipv6 tekstirivien alapuolelle alla oleva tekstin pätkä.
 
-# Allow connections from local network
-host    all             all             192.168.192.0/24        scram-sha-256
+`Allow connections from local network
+
+host    all             all             192.168.192.0/24        scram-sha-256`
 
  3. sitten palomuurin kimppuun, lataa app storesta "firewall configuration", kun olet ladannut sen, avaa sovellus.
  Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE"
