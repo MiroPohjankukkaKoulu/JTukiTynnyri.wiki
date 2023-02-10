@@ -92,7 +92,7 @@ Ensin latasimme webminin-hallintasovelluksen ubuntuun käyttäjien ja palveluide
 
 ### **7. paikkatietolaajennuksen postgis aasennus**
 
-Tee `apt-update`, sitten:
+Tee `sudo apt update`, sitten:
 `sudo apt install postgis`
 
 Nyt se on asennettu
