@@ -33,7 +33,7 @@ sekä connection settings kohta "#superuser_reserved_connections = 3" muutetaan:
 
  kun liikut näkymää vähän alaspäin vastaan tulee sinisen tekstin jälkeen pätkiä valkoista tekstiä. Sinne lisää Ipv6 tekstirivien alapuolelle alla oleva tekstin pätkä.
 
-Allow connections from local network
+#Allow connections from local network
 
 host     all             all             192.168.192.0/24        scram-sha-256
 
@@ -78,6 +78,11 @@ General kohdassa kirjoita vain yhteyden nimi.
 **Username**, käyttäjänimi minkä teit aikasemmin ubuntussa
 
 **Password**, Salasana jonka teit aikasemmin ubuntussa
+
+jos ei ala toimimaan koita käynnistää psql uudelleen näin:
+
+`sudo systemctl restart postgresql`
+
 
 ### **6. Webmin hallinta**
 
