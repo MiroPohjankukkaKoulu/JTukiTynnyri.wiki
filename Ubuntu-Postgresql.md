@@ -43,7 +43,7 @@ host     all             all             192.168.192.0/24        scram-sha-256
  Paina etusivulta kohdasta "status" palomuuri päälle, sitten paina rules ja rulesin ala reunasta "+" merkkiä eli "ADD RULE"
  Siellä menemme simple lehdelle jossa määritämme nimeksi nimen jonka haluamme, protocol kohtaan "TCP" ja porttiin portti joka luki postgresql nanossa ensimmäisessä vaiheessaa. (vakio 5432)
 sitten paina portin perässä olevaa nuolta, se siirtää sinut advanced puolelle jossa painat vain kerran **add** nappia
-Jos ei toimi tee `sudo ufw allow from 192.168.192.0/24 to any port 5432/TCP`
+Jos ei toimi tee `sudo ufw allow from 192.168.192.0/24 to any port 5432`
 
 Voisimme sallia samalla webminin käytön palomuurista. Komennolla `sudo ufw allow from 192.168.192.0/24 to any port 10000`
 
