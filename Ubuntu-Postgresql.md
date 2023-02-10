@@ -51,7 +51,7 @@ Voisimme sallia samalla webminin käytön palomuurista. Komennolla `sudo ufw all
 
 Postgressiin pitää tehdä pää käyttäjä, teemme sen näin:
 
-`sudo -i -u postgresql`
+`sudo -i -u postgres`
 
 sitten lisää tietokoneesi salasana, jonka jälkeen tee:
 
