@@ -57,7 +57,9 @@ sitten lisää tietokoneesi salasana, jonka jälkeen tee:
 
 `psql`
 
-`CREATE ROLE käyttäjänimi PASSWORD salasana SUPERUSER INHERIT LOGIN` ======= (Salasana = Q2werty ||| Käyttäjä postgres) 
+`CREATE ROLE käyttäjänimi PASSWORD 'salasana' SUPERUSER INHERIT LOGIN;` ======= (Salasana = Q2werty ||| Käyttäjä postgres) 
+tai voit vaihtaa postgres salasanan
+`ALTER USER postgres PASSWORD 'uusisalasana'`
 
 `/du` komennolla näet käyttäjän nimen kun olet psql paikassa.
 
