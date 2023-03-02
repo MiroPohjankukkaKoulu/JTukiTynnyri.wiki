@@ -7,3 +7,18 @@ Web-palveluita ja niiden kuormituksen tasausta varten järjestelmään lisättii
 Organisaation ulkopuolelle näkyväksi web-palvelimeksi määritellään NGINX-palvelin. Palomuurisäännöt mahdollistavat liikenteen koneen **http** ja **https** portteihin. Palvelimelle voidaan sijoittaa yksinkertaisia staattisia www-sivuja.Dynaamiset esim. tieotkantaa käyttävät www-sivut on sijoitettu kahdelle identtiselle palvelimelle. NGINX-palvelinjakaa liikenteen tasan näiden kahden palvelimen välillä, jolloin kumpoikaan dynaamisista www-palvelimista ei tukehdu internetistä tuleviin sivupyyntöihin. Suoraa liikennettä internetistä ei sallita näihin palvelimiin.
 
 Tässä ratkaisussa NGINX-palvelin toimii ns. reverse proxy -palvelimena
+
+---
+
+## Taustapalvelimet
+Kuormituksen tasausta varten luotiin 2 kpl apache 2 -webpalvelinta. Ensimmäinen palvelin on **Debian 11**, toinen **Linux Mint 21 Vanessa**.
+Apache-2 palvelinten konfiguraatiotiedostojen ja www -root hakemistojen polut ilmenevät seuraavasta taulukosta:
+
+|Palvelin|Heakemisto tai tiedosto|Polku|
+|---|---|---|
+|www1|www root|var/www/html|
+|www1|apache 2 conf|etc/apache2/apache2.conf|
+|www1|port.conf|etc/apache2/port.conf|
+|www2|www root|var/www/html|
+|www2|apache 2|etc/apache2/apache2.conf|
+|www2|port.conf|etc/apache2/port.conf|
