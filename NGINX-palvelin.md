@@ -25,3 +25,27 @@ Apache-2 palvelinten konfiguraatiotiedostojen ja www -root hakemistojen polut il
 |www2|www root|var/www/html|
 |www2|apache 2|etc/apache2/apache2.conf|
 |www2|port.conf|etc/apache2/port.conf|
+
+Sitten asensimme webmin molempiin koneisiin.
+Ensin menimme linux minttiin ja sinne komentokehotteeseen kirjoitimme:
+
+1. `sudo nano /etc/apt/sources.list`
+
+2. nanoon lisäsimme `deb http://download.webmin.com/download/repository sarge contrib`
+
+3. `wget -q -O- http://www.webmin.com/jcameron-key.asc | sudo apt-key add`
+
+4. `sudo apt update`, `sudo apt install webmin`
+
+5. Jos ei toimi koita ` sudo apt install gnupg2`
+
+
+Sitten debianiin:
+
+1. `apt install curl`
+
+2. `curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh`
+
+3. `sh setup-repos.sh`
+
+4. `apt-get install webmin`
