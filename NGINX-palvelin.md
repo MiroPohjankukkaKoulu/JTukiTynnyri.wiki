@@ -49,3 +49,5 @@ Sitten debianiin:
 3. `sh setup-repos.sh`
 
 4. `apt-get install webmin`
+
+Muista olla pääkäyttäjällä (`su`)
