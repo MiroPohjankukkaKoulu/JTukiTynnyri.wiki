@@ -40,7 +40,6 @@ Ensin menimme linux minttiin ja sinne komentokehotteeseen kirjoitimme:
 5. Jos ei toimi koita ` sudo apt install gnupg2`
 
 
-**PORTTI 10000**
 
 Sitten debianiin:
 
@@ -53,3 +52,9 @@ Sitten debianiin:
 4. `apt-get install webmin`
 
 Muista olla pääkäyttäjällä (`su`)
+
+|Palvelu|Portti|
+|---|---|
+|Webmin|10000|
+|http|80|
+|https|443|
