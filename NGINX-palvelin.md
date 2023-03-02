@@ -20,6 +20,7 @@ Apache-2 palvelinten konfiguraatiotiedostojen ja www -root hakemistojen polut il
 |www1|apache 2 conf|etc/apache2/apache2.conf|
 |www1|port.conf|etc/apache2/port.conf|
 
+|www1|port.conf|etc/apache2/port.conf|
 |---|---|---|
 |www2|www root|var/www/html|
 |www2|apache 2|etc/apache2/apache2.conf|
