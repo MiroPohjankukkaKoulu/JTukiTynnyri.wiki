@@ -40,6 +40,8 @@ Ensin menimme linux minttiin ja sinne komentokehotteeseen kirjoitimme:
 5. Jos ei toimi koita ` sudo apt install gnupg2`
 
 
+**PORTTI 10000**
+
 Sitten debianiin:
 
 1. `apt install curl`
