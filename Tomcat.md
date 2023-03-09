@@ -36,6 +36,8 @@ Niihin pääsee käsiksi menemällä `http://localhost:8080/manager/html`
 
 Tai voit myös mennä `http://localhost:8080/host-manager/html`
 
+
+jos ei toimi `sudo ufw allow 8080`
 ---
 
 ## Geoserver
