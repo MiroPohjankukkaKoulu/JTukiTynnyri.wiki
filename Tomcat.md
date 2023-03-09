@@ -24,7 +24,8 @@ Sitten muokkaamme xml tiedostoa nanon kanssa `sudo nano /etc/tomcat9/tomcat-user
 
 <user username="itsfoss" password="mypassword" roles="admin,admin-gui,manager,manager-gui"/>
 ```
-Password kohtaan Q2werty ja username kohtaan mpadm
+**Password kohtaan Q2werty ja username kohtaan mpadm**
+
 
 Sitten käynnistetään sovellusuudelleen `sudo systemctl restart tomcat9`
 
