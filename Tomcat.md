@@ -3,8 +3,7 @@
 ## Java-pohjaiset web-plavelut
 Apache on luonut java sovelluksia tukevan Tomcat web.palvelimen. sen suosio on vähentynyt viimeaikoina, kun uset organisaatiot ovat siirtyneet Docker-sovelluksiin.
 
-## Geoserver
-paikkatietojen jakamiseen ja karttojen katseluun käytetään usein GeoServer-palvelinta. Sen voi asentaa suoraan tai lisätä sen tomcat sovelluksena. Seuraavassa esimerkissä on asennusohje Tomcat-9-palvelimeen. ALkuperäinen ohje löytyy: https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/
+Alkuperäinen ohje löytyy: https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/
 
 ##Asennus ohje:
 Ensin java asennetaan `sudo apt install default-jdk`
@@ -36,6 +35,11 @@ Asennetaan admin työkalut `sudo apt install tomcat9-admin`
 Niihin pääsee käsiksi menemällä `http://localhost:8080/manager/html`
 
 Tai voit myös mennä `http://localhost:8080/host-manager/html`
+
+---
+
+## Geoserver
+paikkatietojen jakamiseen ja karttojen katseluun käytetään usein GeoServer-palvelinta. Sen voi asentaa suoraan tai lisätä sen tomcat sovelluksena. Seuraavassa esimerkissä on asennusohje Tomcat-9-palvelimeen. Sen voi ladata wat tiedostona osoitteesta `https://geoserver.org/release/maintain/` ja purkaa tomcat-palvelimen `/var/lib/tomcat/webapps`- hakemistoon. Tiedosto tulee zippinä. 
 
 
 
