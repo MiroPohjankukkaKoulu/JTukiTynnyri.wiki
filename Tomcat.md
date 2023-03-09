@@ -41,7 +41,9 @@ jos ei toimi `sudo ufw allow 8080`
 ---
 
 ## Geoserver
-paikkatietojen jakamiseen ja karttojen katseluun käytetään usein GeoServer-palvelinta. Sen voi asentaa suoraan tai lisätä sen tomcat sovelluksena. Seuraavassa esimerkissä on asennusohje Tomcat-9-palvelimeen. Sen voi ladata wat tiedostona osoitteesta `https://geoserver.org/release/maintain/` ja purkaa tomcat-palvelimen `/var/lib/tomcat/webapps`- hakemistoon. Tiedosto tulee zippinä. 
+paikkatietojen jakamiseen ja karttojen katseluun käytetään usein GeoServer-palvelinta. Sen voi asentaa suoraan tai lisätä sen tomcat sovelluksena. Seuraavassa esimerkissä on asennusohje Tomcat-9-palvelimeen. Sen voi ladata wat tiedostona osoitteesta `https://geoserver.org/release/maintain/` ja purkaa tomcat-palvelimen `/var/lib/tomcat/webapps`- hakemistoon. Tiedosto tulee zippinä, koska sitä käytetään myös Windows-pohjaisissa Tomcat-palvelimissa. Debianissa ei ole vakiona unzip-sovellusta, vaan se on ensin asennettava komennolla sudo apt install unzip. Purkaminen pitää suorittaa pääkäyttöoikuksin: `sudo unzip geoserver-2.21.4-war.zip *.war -d /var/lib/tomcat9/webapps`. JA OLE OIkEASSA HAKEMISTOSSA.
+
+Tämä saattaa kestää jonkin aikaa. Sovellus voidaan avata osoitteesta localhost:8080/geoserver
 
 
 
