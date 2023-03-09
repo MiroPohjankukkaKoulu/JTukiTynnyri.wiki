@@ -24,3 +24,5 @@ Sitten muokkaamme xml tiedostoa nanon kanssa `sudo nano /etc/tomcat9/tomcat-user
 
 <user username="itsfoss" password="mypassword" roles="admin,admin-gui,manager,manager-gui"/>
 ```
+
+Sitten käynnistetään sovellusuudelleen `sudo systemctl restart tomcat9`
