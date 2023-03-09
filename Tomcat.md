@@ -15,7 +15,7 @@ Sittenluodaan tomcat9 niminen ryhmä `sudo groupadd tomcat9`, Sitten käyttäjä
 
 Sitten käynnistä tomcat `sudo systemctl start tomcat9`, Voit tarkistaa menikö päälle `sudo systemctl status tomcat9`
 
-Sitten muokkaamme xml tiedostoa nanon kanssa `sudo nano /etc/tomcat9/tomcat-users.xml`, sinne lisäämme loppuun, rivin "</tomcat-users> yläpuolelle tekstin
+Sitten muokkaamme xml tiedostoa nanon kanssa `sudo nano /etc/tomcat9/tomcat-users.xml`, sinne lisäämme loppuun, rivin "</tomcat-users>" yläpuolelle tekstin
 ```
 <role rolename="admin"/>
 <role rolename="admin-gui"/>
