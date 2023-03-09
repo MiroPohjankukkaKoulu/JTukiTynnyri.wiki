@@ -1,1 +1,1 @@
-ohje https://techviewleo.com/install-tomcat-on-debian-bullseye/
+ohje https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/
