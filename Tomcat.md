@@ -11,7 +11,7 @@ Ensin java asennetaan `sudo apt install default-jdk`
 
 Sitten tomcat9 `sudo apt install tomcat9 -y`
 
-Sittenluodaan tomcat9 niminen ryhmä `sudo groupadd tomcat9`, Sitten käyttäjä ryhmään `sudo useradd -s /bin/false -g tomcat9 -d /etc/tomcat9 tomcat9`
+Sittenluodaan tomcat9 niminen ryhmä `sudo groupadd tomcat9`, Sitten käyttäjä ryhmään `sudo useradd -s /bin/false -g mpadm -d /etc/tomcat9 Q2werty`
 
 Sitten käynnistä tomcat `sudo systemctl start tomcat9`, Voit tarkistaa menikö päälle `sudo systemctl status tomcat9`
 
@@ -24,5 +24,17 @@ Sitten muokkaamme xml tiedostoa nanon kanssa `sudo nano /etc/tomcat9/tomcat-user
 
 <user username="itsfoss" password="mypassword" roles="admin,admin-gui,manager,manager-gui"/>
 ```
+Password kohtaan Q2werty ja username kohtaan mpadm
 
 Sitten käynnistetään sovellusuudelleen `sudo systemctl restart tomcat9`
+
+Sitten avataan tomcat9 `http://localhost:8080/`
+
+Asennetaan admin työkalut `sudo apt install tomcat9-admin`
+
+Niihin pääsee käsiksi menemällä `http://localhost:8080/manager/html`
+
+Tai voit myös mennä `http://localhost:8080/host-manager/html`
+
+
+
