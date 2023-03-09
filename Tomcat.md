@@ -11,7 +11,7 @@ Ensin java asennetaan `sudo apt install default-jdk`
 
 Sitten tomcat9 `sudo apt install tomcat9 -y`
 
-Sittenluodaan tomcat9 niminen ryhmä `sudo groupadd tomcat9`, Sitten käyttäjä ryhmään `sudo useradd -s /bin/false -g mpadm -d /etc/tomcat9 Q2werty`
+Sittenluodaan tomcat9 niminen ryhmä `sudo groupadd tomcat9`, Sitten käyttäjä ryhmään `sudo useradd -s /bin/false -g tomcat9 -d /etc/tomcat9 Q2werty`
 
 Sitten käynnistä tomcat `sudo systemctl start tomcat9`, Voit tarkistaa menikö päälle `sudo systemctl status tomcat9`
 
