@@ -1,4 +1,4 @@
-ohjeet: `https://computingforgeeks.com/install-docker-docker-compose-on-linux-mint/?utm_content=cmp-true`
+ohjeet: https://computingforgeeks.com/install-docker-docker-compose-on-linux-mint/?utm_content=cmp-true
 
 
 
